@@ -35,3 +35,4 @@ end
 writefile("Neon/log/startup.log", "yep, your startup is done!")
 pcall(function()
      loadstring(game:HttpGet("https://raw.githubusercontent.com/source-web3z/MORE-hub/refs/heads/main/game.lua"))()
+end)
